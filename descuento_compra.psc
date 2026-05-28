@@ -1,6 +1,14 @@
 Algoritmo decuento_compra
     Definir monto_original, descuento, monto_final Como Real;
-    
+    Repetir
+		Escribir "Ingrese el monto total de la compra:";
+		Leer monto_original;
+		Si monto_original < 0 Entonces
+			Escribir "Error: El monto no puede ser negativo.";
+			Escribir "";
+		FinSi
+		
+	Hasta Que monto_original >= 0 
     Escribir "Ingrese el monto total de la compra:";
     Leer monto_original;
     
